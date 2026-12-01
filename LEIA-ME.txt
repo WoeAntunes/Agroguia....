@@ -1,0 +1,9 @@
+AGROGUIA — SITE PRONTO PARA PUBLICAÇÃO
+
+O arquivo principal é index.html. Ele contém HTML, CSS e JavaScript em um único arquivo e pode ser aberto diretamente em um navegador moderno.
+
+Para publicar gratuitamente: acesse https://app.netlify.com/drop e arraste a pasta agroguia_site (ou um ZIP dela) para a área indicada. O serviço gera um endereço público para compartilhar.
+
+Também é possível publicar o index.html em GitHub Pages ou outro serviço de hospedagem estática.
+
+Observação: as recomendações do site são educativas e não substituem orientação agronômica ou veterinária.
